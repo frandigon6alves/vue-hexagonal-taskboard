@@ -1,0 +1,70 @@
+/* Design tokens: every component reads these variables, never raw values. */
+:root {
+  --ds-font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --ds-font-size-sm: 0.8125rem;
+  --ds-font-size-md: 0.9375rem;
+  --ds-font-size-lg: 1.25rem;
+  --ds-font-size-xl: 1.75rem;
+
+  --ds-space-1: 0.25rem;
+  --ds-space-2: 0.5rem;
+  --ds-space-3: 0.75rem;
+  --ds-space-4: 1rem;
+  --ds-space-6: 1.5rem;
+  --ds-space-8: 2rem;
+
+  --ds-radius-sm: 6px;
+  --ds-radius-md: 10px;
+  --ds-radius-pill: 999px;
+
+  --ds-color-bg: #f6f7fb;
+  --ds-color-surface: #ffffff;
+  --ds-color-surface-muted: #eef1f7;
+  --ds-color-border: #d8dde8;
+  --ds-color-text: #1c2333;
+  --ds-color-text-muted: #5b6478;
+  --ds-color-primary: #2f5bd3;
+  --ds-color-primary-hover: #2449ad;
+  --ds-color-on-primary: #ffffff;
+  --ds-color-danger: #b42318;
+  --ds-color-danger-soft: #fdecea;
+  --ds-color-success: #1f7a4d;
+  --ds-color-success-soft: #e5f5ec;
+  --ds-color-warning: #8a5a00;
+  --ds-color-warning-soft: #fff4d6;
+  --ds-color-info-soft: #e8eefc;
+  --ds-focus-ring: 0 0 0 3px rgb(47 91 211 / 35%);
+  --ds-shadow-card: 0 1px 2px rgb(16 24 40 / 6%), 0 1px 3px rgb(16 24 40 / 10%);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ds-color-bg: #12151c;
+    --ds-color-surface: #1b2029;
+    --ds-color-surface-muted: #232a36;
+    --ds-color-border: #333c4d;
+    --ds-color-text: #e8ebf2;
+    --ds-color-text-muted: #a3abbd;
+    --ds-color-primary: #6b8ff0;
+    --ds-color-primary-hover: #87a5f5;
+    --ds-color-on-primary: #0d1220;
+    --ds-color-danger: #f2877d;
+    --ds-color-danger-soft: #3a1f1d;
+    --ds-color-success: #6fd3a0;
+    --ds-color-success-soft: #18322a;
+    --ds-color-warning: #f0c060;
+    --ds-color-warning-soft: #3a3018;
+    --ds-color-info-soft: #232f4d;
+    --ds-shadow-card: none;
+  }
+}
+
+/* Hides content visually but keeps it available to screen readers. */
+.ds-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
