@@ -35,11 +35,14 @@ jobs:
         with:
           node-version: 24
           cache: npm
-      - uses: cypress-io/github-action@v6
+      - uses: actions/cache@v4
         with:
-          build: npm run build-only
-          start: npm run preview
-          wait-on: http://localhost:4173
+          path: ~/.cache/Cypress
+          key: cypress-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+      - run: npm ci
+      - run: npm run build-only
+      # Same command as locally: serves the build with `vite preview` and runs Cypress headless.
+      - run: npm run test:e2e
       - uses: actions/upload-artifact@v4
         if: failure()
         with:
